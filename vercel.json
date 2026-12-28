@@ -14,7 +14,9 @@
   ],
   "redirects": [
     { "source": "/getting-started/faq", "destination": "/getting-started/quick-start/#troubleshooting", "permanent": true },
+    { "source": "/getting-started/faq/", "destination": "/getting-started/quick-start/#troubleshooting", "permanent": true },
     { "source": "/migrate/pcrt", "destination": "/getting-started/pcrt-migration-guide/", "permanent": true },
+    { "source": "/migrate/pcrt/", "destination": "/getting-started/pcrt-migration-guide/", "permanent": true },
     { "source": "/docs/(.*)", "destination": "/$1", "permanent": true }
   ]
 }
