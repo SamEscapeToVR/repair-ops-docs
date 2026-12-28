@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Payment Type Reports
+description: "Group RepairOps transactions by payment method, review individual payments, and compare monthly totals for cash, cards, and other methods."
 ---
-
-# Payment Type Reports
 
 Payment Type Reports break down your revenue by how customers paid — cash, credit/debit card, check, store credit, or other methods. These reports help you reconcile payment processors, track cash handling, and understand customer payment preferences.
 

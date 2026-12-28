@@ -1,6 +1,6 @@
 ---
 title: "User Guide"
-description: "Role-based workflow guides for every position"
+description: "Find the RepairOps guide for your role, from checking in devices at the front desk to diagnosing repairs, assigning work, and reviewing quality."
 sidebar:
   order: 1
 ---
@@ -183,8 +183,7 @@ Can't find what you need?
 - **Ticket workflows:** See [Ticket State Machine](/reference/state-machine/)
 - **Keyboard shortcuts:** See [Shortcuts](/reference/shortcuts/)
 - **Glossary:** See [Terms](/reference/glossary/)
-- **Email support:** support@repairops.app
-- **Community:** community.repairops.app
+- **Email support:** [support@repairops.app](mailto:support@repairops.app)
 
 ---
 

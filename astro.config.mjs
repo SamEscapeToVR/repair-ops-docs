@@ -16,8 +16,8 @@ export default defineConfig({
       social: [
         {
           icon: 'github',
-          label: 'GitHub',
-          href: 'https://github.com/SamEscapeToVR/repair-ops-saas',
+          label: 'Documentation on GitHub',
+          href: 'https://github.com/SamEscapeToVR/repair-ops-docs',
         },
       ],
       customCss: ['./src/styles/custom.css'],
@@ -143,12 +143,13 @@ export default defineConfig({
         },
       ],
       editLink: {
-        baseUrl: 'https://github.com/SamEscapeToVR/repair-ops-saas/edit/main/docs-repairops-app/src/content/docs/',
+        baseUrl: 'https://github.com/SamEscapeToVR/repair-ops-docs/edit/main/',
       },
       lastUpdated: true,
       pagination: true,
       favicon: '/favicon.svg',
       components: {
+        Head: './src/components/DocsHead.astro',
         Footer: './src/components/DocsFooter.astro',
       },
     }),

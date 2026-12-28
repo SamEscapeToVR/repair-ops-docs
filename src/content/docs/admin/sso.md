@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "SSO / SAML"
-description: "Set up SAML 2.0 or OIDC single sign-on authentication"
+description: "Connect your identity provider to RepairOps with SAML or OIDC, map user attributes and groups, and troubleshoot sign-in errors."
 sidebar:
   order: 3
 ---

@@ -27,6 +27,9 @@ Open [http://localhost:4321](http://localhost:4321) for local development with h
 | `npm run dev`  | Start dev server with hot reload     |
 | `npm run build`| Production build (output in `/dist`) |
 | `npm run preview` | Preview production build locally  |
+| `npm run seo:check` | Check the built sitemap, metadata, local links and anchors |
+
+Run `npm run build && npm run seo:check` before submitting docs changes. To check deployed HTML, run `BASE_URL=https://docs.repairops.app npm run seo:check` after building locally. Image paths are checked against the local build.
 
 ## Project Structure
 
@@ -53,6 +56,8 @@ Content lives in `src/content/docs/`. New pages require:
 
 1. Adding the file under `src/content/docs/`
 2. Updating the sidebar in `astro.config.mjs`
+
+Give each page a unique frontmatter description. Starlight renders the page title as the H1, so begin content sections at H2. For guides with a known publication date, use `published: YYYY-MM-DD` to enable Article metadata. Existing dates are based on the first production deployment containing each guide (UTC). Starlight uses the file’s Git history for the last update.
 
 ## License
 

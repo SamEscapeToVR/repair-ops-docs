@@ -1,0 +1,33 @@
+---
+import Head from '@astrojs/starlight/components/Head.astro';
+
+const { entry, lang, lastUpdated } = Astro.locals.starlightRoute;
+const { title, description, published } = entry.data;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const publisher = {
+  '@type': 'Organization',
+  '@id': 'https://www.repairops.app/#organization',
+  name: 'RepairOps',
+  url: 'https://www.repairops.app/',
+};
+const article = published && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  mainEntityOfPage: url,
+  headline: title,
+  description,
+  inLanguage: lang,
+  datePublished: published.toISOString().slice(0, 10),
+  dateModified: lastUpdated?.toISOString(),
+  author: publisher,
+  publisher,
+};
+---
+<Head />
+{article && (
+  <>
+    <meta property="article:published_time" content={article.datePublished} />
+    {article.dateModified && <meta property="article:modified_time" content={article.dateModified} />}
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(article).replace(/</g, '\\u003c')} />
+  </>
+)}

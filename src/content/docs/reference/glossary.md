@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Glossary"
-description: "Common terms, statuses, roles, and abbreviations used in RepairOps"
+description: "Look up RepairOps ticket statuses, staff roles, and abbreviations to understand the terms used in your shop’s repair workflow."
 sidebar:
   order: 5
 ---

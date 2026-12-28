@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Your First Ticket"
-description: "Step-by-step walkthrough of the complete repair workflow"
+description: "Follow a RepairOps ticket from device check-in through diagnostics, quote approval, repair, quality review, and customer pickup."
 sidebar:
   order: 2
 ---
@@ -543,4 +544,4 @@ This history is kept for:
 - **[Plans and Billing](/getting-started/plans-and-billing/)** — Explore features like SMS reminders, appointment booking, etc.
 - **[User Guide by Role](/user-guide/)** — Deep dive into workflows for your specific role
 
-**Questions?** Check [Frequently Asked Questions](../faq/) or email **support@repairops.app**.
+**Questions?** See [Quick Start troubleshooting](/getting-started/quick-start/#troubleshooting) or email [support@repairops.app](mailto:support@repairops.app).

@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Technician Workflow"
-description: "Diagnostics, repair logging, parts tracking, time management"
+description: "Work through your RepairOps ticket queue, document diagnostics, request parts, log time, and prepare each device for quality review."
 sidebar:
   order: 3
 ---

@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Backups & Exports"
-description: "Automated backups, compliance exports, and data portability"
+description: "Check what RepairOps includes in daily backups, review retention by plan, and learn how to restore shop data and export records for audits."
 sidebar:
   order: 5
 ---

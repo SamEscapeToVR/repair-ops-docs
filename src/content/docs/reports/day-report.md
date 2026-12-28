@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Day Report
+description: "Run the RepairOps Day Report to review individual transactions, separate parts and labor revenue, and reconcile your cash drawer at closing."
 ---
-
-# Day Report
 
 The Day Report shows all revenue for a single day, split into labor and parts. It's the report your front desk or manager runs at the end of each business day to reconcile the cash drawer and review the day's transactions.
 

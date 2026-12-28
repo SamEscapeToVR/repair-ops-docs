@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Self-Hosted Deployment"
-description: "Docker Compose stack for private-cloud deployment"
+description: "Deploy RepairOps with Docker Compose on your own infrastructure. Configure TLS, run database migrations, and monitor backups and service health."
 sidebar:
   order: 4
 ---
@@ -175,6 +176,6 @@ rollback flows, including running the one-shot `migrate` container for any new m
 
 ## Support
 
-- **Documentation:** [docs.repairops.app](https://docs.repairops.app)
+- **Documentation:** [docs.repairops.app](/)
 - **Self-hosted support** is included with the supported and Business self-hosted packages and with
   Enterprise — contact your account or support channel for upgrade and migration assistance.

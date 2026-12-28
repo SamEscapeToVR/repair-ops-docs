@@ -1,6 +1,6 @@
 ---
 title: Acceptable Use Policy
-description: What you can and can't do with RepairOps, including resource limits by plan.
+description: "Review the RepairOps acceptable use policy for staff, API users, and plugin developers, including plan limits and how to report violations."
 ---
 
 **Effective Date:** March 10, 2026

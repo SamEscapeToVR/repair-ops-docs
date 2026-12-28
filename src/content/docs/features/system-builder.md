@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "System Builder"
-description: "Build custom PC configurations with retail pricing and affiliate links"
+description: "Build a custom PC quote in RepairOps. Select compatible components, check shop inventory, set retail prices, and save builds as templates."
 sidebar:
   order: 3
 ---

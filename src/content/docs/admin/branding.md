@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "White-Label Branding"
-description: "Custom domain, logo, colors, and email templates"
+description: "Set up a custom domain for your RepairOps shop and apply your logo and colors to the customer portal, invoices, and email templates."
 sidebar:
   order: 4
 ---

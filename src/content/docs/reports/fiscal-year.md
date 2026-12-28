@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Fiscal Year Sales & Tax Report
+description: "Prepare an annual sales and tax summary in RepairOps for your accountant, with monthly and quarterly totals based on your shop’s fiscal year."
 ---
-
-# Fiscal Year Sales & Tax Report
 
 The Fiscal Year Tax Report provides a complete annual tax summary designed for your accountant or CPA. It covers an entire fiscal year with monthly and quarterly subtotals, making it the definitive report for annual tax filing.
 

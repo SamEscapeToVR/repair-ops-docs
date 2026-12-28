@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Plugin SDK"
-description: "Develop custom plugins for the RepairOps marketplace"
+description: "Build and test a RepairOps plugin, define its capabilities in the manifest, and submit it to the marketplace for review."
 sidebar:
   order: 3
 ---
@@ -222,10 +223,10 @@ describe('AcmeEmailPlugin', () => {
 
 ## Submitting to the Marketplace
 
-Submit a plugin for review using an **`admin`**-scoped [API key](/developer/api-reference/#authentication):
+Submit a plugin for review using an **`admin`**-scoped [API key](/developer/api-reference/#authentication). Replace `https://repair.example.com` with the address of your RepairOps instance.
 
 ```bash
-curl -X POST "https://app.repairops.app/api/v1/plugins/submit" \
+curl -X POST "https://repair.example.com/api/v1/plugins/submit" \
   -H "Authorization: Bearer ro_live_YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{

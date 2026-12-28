@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Role Permissions"
-description: "What each role can do across the RepairOps platform"
+description: "Check which RepairOps roles can change ticket statuses, assign work, manage billing, and access shop features in the permissions tables."
 sidebar:
   order: 3
 ---
