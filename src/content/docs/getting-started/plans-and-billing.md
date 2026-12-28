@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Plans & Billing"
-description: "Compare tiers, manage credits, and upgrade your plan"
+description: "Compare RepairOps plans, usage limits, and AI credit costs. See how the billing cycle works and what changes when you upgrade."
 sidebar:
   order: 4
 ---

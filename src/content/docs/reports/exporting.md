@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Exporting Reports
+description: "Export RepairOps reports as CSV files for spreadsheets or PDFs for printing. Find previous reports and check how long they stay available."
 ---
-
-# Exporting Reports
 
 Every report in RepairOps can be exported as CSV (for spreadsheets) or PDF (for printing and filing). Export buttons appear at the top of any generated report.
 

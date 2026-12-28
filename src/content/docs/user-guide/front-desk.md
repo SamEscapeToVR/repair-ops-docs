@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Front Desk Workflow"
-description: "Customer intake, quotes, payments, pickup, and communication"
+description: "Check in devices at the front desk, send itemized quotes for approval, update customers, and collect payment at pickup in RepairOps."
 sidebar:
   order: 2
 ---

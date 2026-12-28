@@ -1,6 +1,6 @@
 ---
 title: Cookie Policy
-description: The cookies and browser storage RepairOps uses — and the ones we don't (no ads, no trackers).
+description: "Learn how RepairOps uses cookies and browser storage across the platform and customer portal, and how to manage cookies in your browser."
 ---
 
 **Effective Date:** March 10, 2026

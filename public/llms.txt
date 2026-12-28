@@ -1,0 +1,19 @@
+# RepairOps documentation
+
+> Guides for shop owners, technicians and developers who use RepairOps to manage repairs, inventory, payments and customer communications.
+
+## Getting started
+
+- [Quick start](https://docs.repairops.app/getting-started/quick-start/) covers access, onboarding and shop setup.
+- [First ticket](https://docs.repairops.app/getting-started/your-first-ticket/) follows a repair through the shop.
+- [Migration from PC Repair Tracker](https://docs.repairops.app/getting-started/pcrt-migration-guide/) explains how to export, preview and import records.
+
+## Product reference
+
+- [Workflows by role](https://docs.repairops.app/user-guide/)
+- [Features](https://docs.repairops.app/features/)
+- [Reports and exports](https://docs.repairops.app/reports/)
+- [Administration](https://docs.repairops.app/admin/)
+- [API reference](https://docs.repairops.app/developer/api-reference/)
+- [Self-hosted installation](https://docs.repairops.app/developer/selfhost-customer-install-instructions/)
+- [Current plans and pricing](https://www.repairops.app/pricing)

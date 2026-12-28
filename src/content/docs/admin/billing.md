@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Billing & Subscriptions"
-description: "Manage your plan, upgrade, and track usage"
+description: "Manage your RepairOps subscription, check usage against plan limits, update your payment method, and review invoices and AI credit purchases."
 sidebar:
   order: 2
 ---

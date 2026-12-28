@@ -1,9 +1,8 @@
 ---
+published: 2026-03-13
 title: Migrate from PC Repair Tracker (PCRT)
-description: Export data from PC Repair Tracker and import into RepairOps using the PCRT Migration Wizard.
+description: "Move PC Repair Tracker data into RepairOps. Export CSV files, map shops and ticket statuses, and run a preview before importing records."
 ---
-
-# Migrating from PC Repair Tracker (PCRT) to RepairOps
 
 This guide walks you through exporting your data from PC Repair Tracker and importing it into RepairOps using the built-in PCRT Migration Wizard.
 
@@ -47,7 +46,7 @@ You need to run 7 SQL queries against your PCRT MySQL database and save each res
 
 ### Option A: Use the Export Scripts Page
 
-Visit **[/migrate/pcrt](/migrate/pcrt)** in your browser. This page lists all 7 queries with copy-to-clipboard buttons and a "Download .sql" option.
+Open `/migrate/pcrt` on your shop’s RepairOps server. Expand **Show the seven CSV export queries** to copy individual queries or choose **Download .sql** to save them all.
 
 ### Option B: Run the Queries Manually
 

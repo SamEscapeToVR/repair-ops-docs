@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Sales Tax Report
+description: "Run a RepairOps sales tax report for a date range to compare taxable and non-taxable revenue and review the tax collected in each category."
 ---
-
-# Sales Tax Report
 
 The Sales Tax Report gives you a complete breakdown of taxable and non-taxable revenue, total tax collected, and per-category tax details for any date range. It's the report you'll use most often when filing sales tax with your state or local tax authority.
 

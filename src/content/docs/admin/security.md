@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Security & Access Control"
-description: "Encryption, RLS, audit logging, and compliance"
+description: "Set up two-factor authentication in RepairOps, manage API keys and staff permissions, and use audit logs to review account activity."
 sidebar:
   order: 6
 ---
@@ -72,11 +73,11 @@ can create or revoke keys.
 
 ### Using API Keys
 
-In API requests, include your key in the Authorization header:
+Replace `https://repair.example.com` with the address of your RepairOps instance and include your key in the Authorization header.
 
 ```bash
 curl -H "Authorization: Bearer ro_live_YOUR_API_KEY" \
-  https://app.repairops.app/api/v1/tickets
+  https://repair.example.com/api/v1/tickets
 ```
 
 See [API Reference](/developer/api-reference/) for full API documentation.

@@ -1,4 +1,5 @@
 ---
+published: 2026-10-10
 title: "Self-Host Customer Install Instructions"
 description: "Install RepairOps Shop Owner Edition on your own server, with separate instructions for Full / tiered closed-runtime packages."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Admin Guide"
-description: "Manage your RepairOps organization settings"
+description: "Use the RepairOps admin checklist to manage billing, review staff access, configure backups, and set up branding and single sign-on."
 sidebar:
   order: 1
 ---
@@ -83,6 +83,5 @@ Assign roles in **Settings** → **Team** → **Members**.
 
 - **[Feature Documentation](/features/)** — How to use RepairOps features
 - **[Developer Documentation](/developer/)** — API, plugins, self-hosted
-- **[Documentation Home](https://docs.repairops.app)** — Guides and reference
-- **[Community](https://community.repairops.app)** — Ask questions and share tips
+- **[Documentation Home](/)** — Guides and reference
 - **[Support](mailto:support@repairops.app)** — Contact our support team

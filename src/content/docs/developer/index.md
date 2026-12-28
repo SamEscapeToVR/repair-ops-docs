@@ -1,6 +1,6 @@
 ---
 title: "Developer Guide"
-description: "Build integrations and plugins for RepairOps"
+description: "Start a RepairOps integration with REST API examples, compare plugin and webhook use cases, and check which plan your project needs."
 sidebar:
   order: 1
 ---
@@ -42,9 +42,12 @@ is shown only once.
 <img src="/images/screenshots/dark/desktop/settings-api-keys.png" alt="RepairOps API Key generation and management interface" class="screenshot dark-only" loading="lazy" />
 
 ### 2. Make an API Call
+
+In these examples, replace `https://repair.example.com` with the address of your RepairOps instance.
+
 ```bash
 curl -H "Authorization: Bearer ro_live_YOUR_API_KEY" \
-  https://app.repairops.app/api/v1/tickets
+  https://repair.example.com/api/v1/tickets
 ```
 
 ### 3. Read the API Reference
@@ -70,7 +73,7 @@ schema are exported from `@repairops/plugin-sdk`. A minimal manifest:
 Submit a packaged plugin for review with an `admin`-scoped API key:
 
 ```bash
-curl -X POST "https://app.repairops.app/api/v1/plugins/submit" \
+curl -X POST "https://repair.example.com/api/v1/plugins/submit" \
   -H "Authorization: Bearer ro_live_YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{ "manifest": { ... }, "bundle_url": "https://example.com/my-plugin.zip" }'
@@ -117,7 +120,7 @@ signed with HMAC-SHA256 in `X-RepairOps-Signature`:
 
 ```bash
 curl -H "Authorization: Bearer ro_live_YOUR_API_KEY" \
-  "https://app.repairops.app/api/v1/tickets?per_page=100&page=1"
+  "https://repair.example.com/api/v1/tickets?per_page=100&page=1"
 ```
 
 ### Create Repair Tickets Programmatically
@@ -135,7 +138,7 @@ curl -X POST \
     "device_id": "device-uuid",
     "issue_description": "Cracked screen"
   }' \
-  https://app.repairops.app/api/v1/tickets
+  https://repair.example.com/api/v1/tickets
 ```
 
 ## Authentication
@@ -223,8 +226,8 @@ Organization
 
 ## Getting Help
 
-- **Documentation:** [docs.repairops.app](https://docs.repairops.app)
-- **Source / issues:** [github.com/SamEscapeToVR/repair-ops-saas](https://github.com/SamEscapeToVR/repair-ops-saas)
+- **Documentation:** [docs.repairops.app](/)
+- **Integration support:** [support@repairops.app](mailto:support@repairops.app)
 
 ---
 

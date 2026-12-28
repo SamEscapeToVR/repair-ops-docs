@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Sales Reports
+description: "Compare sales from repair invoices and POS transactions in RepairOps. Review a custom date range or check monthly, quarterly, and annual totals."
 ---
-
-# Sales Reports
 
 RepairOps provides sales reports at multiple time scales — from custom date ranges to monthly, quarterly, and yearly summaries. All sales reports combine revenue from repair invoices and POS transactions automatically.
 

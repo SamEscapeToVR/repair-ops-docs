@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Team Setup & Roles"
-description: "Invite staff, assign roles, and configure permissions"
+description: "Invite staff to RepairOps, choose roles for each team member, and check who can manage repairs and billing across your shops."
 sidebar:
   order: 3
 ---

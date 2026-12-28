@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Knowledge Base + AI Chat"
-description: "Searchable repair articles and AI-powered assistant"
+description: "Create and publish repair procedures in the RepairOps knowledge base. Learn how your team can search articles and ask questions in AI chat."
 sidebar:
   order: 2
 ---

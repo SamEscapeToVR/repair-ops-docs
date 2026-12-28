@@ -1,6 +1,6 @@
 ---
 title: Data Processing Addendum (DPA)
-description: GDPR and CCPA compliance terms for how RepairOps processes personal data on your behalf.
+description: "Read the RepairOps data processing addendum for details on controller and processor duties, subprocessors, data retention, and audit rights."
 ---
 
 **Effective Date:** March 10, 2026

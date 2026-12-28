@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Quick Start Guide"
-description: "Set up your RepairOps account and onboard your shop in 15 minutes"
+description: "Set up your shop in RepairOps, invite staff, choose notification settings, and follow your first repair ticket through the workflow."
 sidebar:
   order: 1
 ---
@@ -9,7 +10,9 @@ Get your RepairOps account up and running in 15 minutes.
 
 ## Step 1: Create Your Account
 
-1. Go to **repairops.app** and click **"Sign Up"**
+Hosted RepairOps is in closed beta. If you don’t have an invitation, [join the waitlist](https://www.repairops.app/signup). Joining the list does not create an account.
+
+1. Open the sign-in link in your RepairOps invitation
 2. Enter your email address
 3. Check your inbox for the magic link (valid for 24 hours)
 4. Click the link — you're logged in, no password needed

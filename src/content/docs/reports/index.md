@@ -1,8 +1,7 @@
 ---
 title: Reports
+description: "Choose a RepairOps report to review daily revenue, compare sales periods, reconcile payments, or check tax totals for each shop."
 ---
-
-# Reports
 
 RepairOps includes a full suite of financial reports designed for repair shop owners, managers, and accountants. Every report is available on **all plans** (Starter, Pro, Enterprise) — because filing taxes and tracking revenue shouldn't be a premium feature.
 

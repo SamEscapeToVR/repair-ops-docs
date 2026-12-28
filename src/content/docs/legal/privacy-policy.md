@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: How RepairOps collects, uses, stores, and protects your personal information across the platform.
+description: "Review what personal information RepairOps collects, how it uses and shares that data, how long it keeps records, and how to exercise your rights."
 ---
 
 **Effective Date:** March 10, 2026

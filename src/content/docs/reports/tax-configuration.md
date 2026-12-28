@@ -1,8 +1,8 @@
 ---
+published: 2026-03-12
 title: Tax Configuration
+description: "Configure tax rates, labels, fiscal year, and tax ID for each shop in RepairOps. Learn how service categories and exemptions affect sales."
 ---
-
-# Tax Configuration
 
 Before running tax reports, configure your shop's tax rates, labels, fiscal year, and Tax ID. These settings determine how tax is calculated on new transactions and how reports are grouped.
 

@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Customer Portal"
-description: "Track repairs, approve quotes, make payments online"
+description: "Use your RepairOps customer portal link to track a repair, review a quote, message the shop, make a payment, or download a receipt."
 sidebar:
   order: 5
 ---

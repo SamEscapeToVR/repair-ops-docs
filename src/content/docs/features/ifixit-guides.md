@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "iFixit Repair Guides"
-description: "Embed step-by-step repair guides from iFixit in your workflow"
+description: "Review the licensing and setup requirements for iFixit guides in RepairOps, including how to search for a guide and attach it to a ticket."
 sidebar:
   order: 8
 ---

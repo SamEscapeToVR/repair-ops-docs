@@ -1,6 +1,7 @@
 ---
+published: 2026-03-10
 title: "Manager Workflow"
-description: "Triage, dispatch, QC oversight, staff management, KPIs"
+description: "Use the RepairOps Kanban board to assign repairs, follow up on delayed tickets, review quality checks, and monitor your team’s workload."
 sidebar:
   order: 4
 ---

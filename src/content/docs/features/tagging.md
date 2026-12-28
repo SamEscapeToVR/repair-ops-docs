@@ -1,4 +1,5 @@
 ---
+published: 2026-03-12
 title: Tagging System
 description: Classify work orders, flag devices, and segment customers using colored tags with automation rules and reporting.
 ---
